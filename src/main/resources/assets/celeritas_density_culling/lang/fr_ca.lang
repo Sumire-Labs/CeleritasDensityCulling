@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Culling par densité
+celeritas_density_culling.options.open=Culling par densité...
+celeritas_density_culling.options.mode=Mode
+celeritas_density_culling.options.mode.off=Désactivé
+celeritas_density_culling.options.mode.low=Faible
+celeritas_density_culling.options.mode.high=Élevé
+celeritas_density_culling.options.mode.custom=Personnalisé
+celeritas_density_culling.options.mode.off.tooltip=Affiche toutes les entités : aucun culling.
+celeritas_density_culling.options.mode.low.tooltip=Cache davantage une foule pour plus de performance : au plus 6 de chaque type par section de 16x16x16 à 16+ blocs de distance, 2 à 32+, 1 à 64+.
+celeritas_density_culling.options.mode.high.tooltip=Par défaut : au plus 8 de chaque type par section de 16x16x16 à 16+ blocs de distance, 4 à 32+, 2 à 64+.
+celeritas_density_culling.options.mode.custom.tooltip=Les paliers définis dans config/celeritas_density_culling.properties, qui ne correspondent à aucun préréglage.
+celeritas_density_culling.options.group.entities=Entités
+celeritas_density_culling.options.group.sections=Sections
+celeritas_density_culling.options.per_type=Compter chaque type séparément
+celeritas_density_culling.options.per_type.tooltip=Chaque type d'entité a sa propre limite : une vache dans un enclos à moutons n'est jamais cachée à cause des moutons. Désactivé : tous les types partagent une même limite par section.
+celeritas_density_culling.options.only_living=Entités vivantes seulement
+celeritas_density_culling.options.only_living.tooltip=Seuls les animaux et les monstres sont cachés. Désactivé : les cadres, les objets au sol, les wagonnets et les autres entités sont aussi cachés.
+celeritas_density_culling.options.keep_named=Garder les entités nommées
+celeritas_density_culling.options.keep_named.tooltip=Les entités portant une étiquette de nom ne sont jamais cachées.
+celeritas_density_culling.options.excluded_entities=Entités exclues...
+celeritas_density_culling.options.excluded_entities.tooltip=Types d'entités jamais cachés. Les joueurs ne le sont jamais.
+celeritas_density_culling.options.excluded_entities.title=Entités exclues
+celeritas_density_culling.options.excluded_entities.hint=Identifiants d'entités, séparés par des virgules (minecraft: peut être omis)
+celeritas_density_culling.options.boundary_margin=Marge de bordure de section
+celeritas_density_culling.options.boundary_margin.tooltip=Distance jusqu'à laquelle une entité peut sortir de sa section de 16x16x16 avant de compter pour la section voisine. Évite que les entités situées sur une bordure changent sans arrêt de groupe.
+celeritas_density_culling.options.blocks=%s blocs

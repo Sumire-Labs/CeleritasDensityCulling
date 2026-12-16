@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "compatibilityLevel": "JAVA_8",
+  "package": "@{MOD_PACKAGE}.mixin",
+  "plugin": "@{MOD_PACKAGE}.mixin.ModMixinConfigPlugin",
+  "refmap": "@{MIXIN_REFMAP}",
+  "target": "@env(DEFAULT)",
+  "mixins": [],
+  "client": ["MinecraftMixin", "RenderManagerMixin", "RenderLibEntityRendererMixin"],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

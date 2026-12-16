@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Culling por densidad
+celeritas_density_culling.options.open=Culling por densidad...
+celeritas_density_culling.options.mode=Modo
+celeritas_density_culling.options.mode.off=Desactivado
+celeritas_density_culling.options.mode.low=Bajo
+celeritas_density_culling.options.mode.high=Alto
+celeritas_density_culling.options.mode.custom=Personalizado
+celeritas_density_culling.options.mode.off.tooltip=Dibuja todas las entidades: sin culling.
+celeritas_density_culling.options.mode.low.tooltip=Oculta más de una multitud para ganar rendimiento: como máximo 6 de cada tipo por sección de 16x16x16 a 16+ bloques de distancia, 2 a 32+ y 1 a 64+.
+celeritas_density_culling.options.mode.high.tooltip=El valor predeterminado: como máximo 8 de cada tipo por sección de 16x16x16 a 16+ bloques de distancia, 4 a 32+ y 2 a 64+.
+celeritas_density_culling.options.mode.custom.tooltip=Los niveles de config/celeritas_density_culling.properties, que no coinciden con ningún preajuste.
+celeritas_density_culling.options.group.entities=Entidades
+celeritas_density_culling.options.group.sections=Secciones
+celeritas_density_culling.options.per_type=Contar cada tipo por separado
+celeritas_density_culling.options.per_type.tooltip=Cada tipo de entidad tiene su propio límite, así que una vaca en un corral de ovejas nunca se oculta por culpa de las ovejas. Desactivado: todos los tipos comparten un límite por sección.
+celeritas_density_culling.options.only_living=Solo entidades vivas
+celeritas_density_culling.options.only_living.tooltip=Solo se ocultan animales y criaturas. Desactivado: también se ocultan marcos, objetos tirados, vagonetas y otras entidades.
+celeritas_density_culling.options.keep_named=Conservar entidades con nombre
+celeritas_density_culling.options.keep_named.tooltip=Las entidades con una etiqueta de nombre nunca se ocultan.
+celeritas_density_culling.options.excluded_entities=Entidades excluidas...
+celeritas_density_culling.options.excluded_entities.tooltip=Tipos de entidad que nunca se ocultan. Los jugadores nunca se ocultan.
+celeritas_density_culling.options.excluded_entities.title=Entidades excluidas
+celeritas_density_culling.options.excluded_entities.hint=IDs de entidad, separados por comas (se puede omitir minecraft:)
+celeritas_density_culling.options.boundary_margin=Margen del borde de sección
+celeritas_density_culling.options.boundary_margin.tooltip=Qué tan lejos puede salirse una entidad de su sección de 16x16x16 antes de contar para la vecina. Evita que las entidades en el borde de una sección cambien de grupo una y otra vez.
+celeritas_density_culling.options.blocks=%s bloques

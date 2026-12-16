@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=密度剔除
+celeritas_density_culling.options.open=密度剔除...
+celeritas_density_culling.options.mode=模式
+celeritas_density_culling.options.mode.off=關閉
+celeritas_density_culling.options.mode.low=低
+celeritas_density_culling.options.mode.high=高
+celeritas_density_culling.options.mode.custom=自訂
+celeritas_density_culling.options.mode.off.tooltip=繪製所有實體：不進行剔除。
+celeritas_density_culling.options.mode.low.tooltip=隱藏更多聚集的實體以換取更高速度：在 16 格以上距離的每個 16x16x16 區段中，每種實體最多顯示 6 個，32 格以上 2 個，64 格以上 1 個。
+celeritas_density_culling.options.mode.high.tooltip=預設值：在 16 格以上距離的每個 16x16x16 區段中，每種實體最多顯示 8 個，32 格以上 4 個，64 格以上 2 個。
+celeritas_density_culling.options.mode.custom.tooltip=來自 config/celeritas_density_culling.properties 的分級，與任何預設組合都不相符。
+celeritas_density_culling.options.group.entities=實體
+celeritas_density_culling.options.group.sections=區段
+celeritas_density_culling.options.per_type=依種類分別計數
+celeritas_density_culling.options.per_type.tooltip=每種實體各有自己的上限，因此羊圈裡的牛絕不會因為羊而被隱藏。關閉：所有種類共用每個區段的同一上限。
+celeritas_density_culling.options.only_living=僅限生物
+celeritas_density_culling.options.only_living.tooltip=只隱藏動物和怪物。關閉：物品展示框、掉落物、礦車等其他實體也會被隱藏。
+celeritas_density_culling.options.keep_named=保留已命名的實體
+celeritas_density_culling.options.keep_named.tooltip=用命名牌命名過的實體永遠不會被隱藏。
+celeritas_density_culling.options.excluded_entities=排除的實體...
+celeritas_density_culling.options.excluded_entities.tooltip=永遠不會被隱藏的實體類型。玩家永遠不會被隱藏。
+celeritas_density_culling.options.excluded_entities.title=排除的實體
+celeritas_density_culling.options.excluded_entities.hint=實體 ID，以逗號分隔（可省略 minecraft:）
+celeritas_density_culling.options.boundary_margin=區段邊界緩衝
+celeritas_density_culling.options.boundary_margin.tooltip=實體可以離開其 16x16x16 區段多遠，才會被計入相鄰區段。防止位於區段邊界上的實體在群組之間來回切換。
+celeritas_density_culling.options.blocks=%s 格

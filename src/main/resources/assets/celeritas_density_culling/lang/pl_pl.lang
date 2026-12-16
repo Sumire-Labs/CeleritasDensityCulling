@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Culling gęstości
+celeritas_density_culling.options.open=Culling gęstości...
+celeritas_density_culling.options.mode=Tryb
+celeritas_density_culling.options.mode.off=Wyłączony
+celeritas_density_culling.options.mode.low=Niski
+celeritas_density_culling.options.mode.high=Wysoki
+celeritas_density_culling.options.mode.custom=Własny
+celeritas_density_culling.options.mode.off.tooltip=Rysuje wszystkie byty: bez cullingu.
+celeritas_density_culling.options.mode.low.tooltip=Ukrywa większą część tłumu dla większej wydajności: najwyżej 6 bytów każdego rodzaju na sekcję 16x16x16 w odległości 16+ bloków, 2 przy 32+, 1 przy 64+.
+celeritas_density_culling.options.mode.high.tooltip=Domyślny: najwyżej 8 bytów każdego rodzaju na sekcję 16x16x16 w odległości 16+ bloków, 4 przy 32+, 2 przy 64+.
+celeritas_density_culling.options.mode.custom.tooltip=Progi z pliku config/celeritas_density_culling.properties, które nie pasują do żadnego ustawienia wstępnego.
+celeritas_density_culling.options.group.entities=Byty
+celeritas_density_culling.options.group.sections=Sekcje
+celeritas_density_culling.options.per_type=Licz każdy rodzaj osobno
+celeritas_density_culling.options.per_type.tooltip=Każdy rodzaj bytu ma własny limit, więc krowa w zagrodzie z owcami nigdy nie zostanie ukryta z powodu owiec. Wyłączone: wszystkie rodzaje dzielą jeden limit na sekcję.
+celeritas_density_culling.options.only_living=Tylko żywe byty
+celeritas_density_culling.options.only_living.tooltip=Ukrywane są tylko zwierzęta i moby. Wyłączone: ukrywane są też ramki, upuszczone przedmioty, wagoniki i inne byty.
+celeritas_density_culling.options.keep_named=Zachowaj nazwane byty
+celeritas_density_culling.options.keep_named.tooltip=Byty z plakietką nigdy nie są ukrywane.
+celeritas_density_culling.options.excluded_entities=Wykluczone byty...
+celeritas_density_culling.options.excluded_entities.tooltip=Rodzaje bytów, które nigdy nie są ukrywane. Gracze nigdy nie są ukrywani.
+celeritas_density_culling.options.excluded_entities.title=Wykluczone byty
+celeritas_density_culling.options.excluded_entities.hint=ID bytów, rozdzielone przecinkami (minecraft: można pominąć)
+celeritas_density_culling.options.boundary_margin=Margines granicy sekcji
+celeritas_density_culling.options.boundary_margin.tooltip=Jak daleko byt może wyjść poza swoją sekcję 16x16x16, zanim zostanie zaliczony do sąsiedniej. Zapobiega ciągłemu przeskakiwaniu bytów na granicy sekcji między grupami.
+celeritas_density_culling.options.blocks=%s bl.

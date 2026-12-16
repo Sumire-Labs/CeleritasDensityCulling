@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Відсікання за щільністю
+celeritas_density_culling.options.open=Відсікання за щільністю...
+celeritas_density_culling.options.mode=Режим
+celeritas_density_culling.options.mode.off=Вимк.
+celeritas_density_culling.options.mode.low=Низький
+celeritas_density_culling.options.mode.high=Високий
+celeritas_density_culling.options.mode.custom=Власний
+celeritas_density_culling.options.mode.off.tooltip=Відображає всі сутності: без відсікання.
+celeritas_density_culling.options.mode.low.tooltip=Приховує більшу частину скупчення заради швидкості: не більше 6 сутностей кожного виду на секцію 16x16x16 на відстані від 16 блоків, 2 — від 32, 1 — від 64.
+celeritas_density_culling.options.mode.high.tooltip=Типово: не більше 8 сутностей кожного виду на секцію 16x16x16 на відстані від 16 блоків, 4 — від 32, 2 — від 64.
+celeritas_density_culling.options.mode.custom.tooltip=Рівні з config/celeritas_density_culling.properties, що не збігаються з жодним пресетом.
+celeritas_density_culling.options.group.entities=Сутності
+celeritas_density_culling.options.group.sections=Секції
+celeritas_density_culling.options.per_type=Рахувати кожен вид окремо
+celeritas_density_culling.options.per_type.tooltip=Кожен тип сутностей має власний ліміт, тож корова в загоні з вівцями ніколи не приховується через овець. Вимк.: усі види мають один спільний ліміт на секцію.
+celeritas_density_culling.options.only_living=Лише живі сутності
+celeritas_density_culling.options.only_living.tooltip=Приховуються лише тварини та моби. Вимк.: рамки, викинуті предмети, вагонетки та інші сутності теж приховуються.
+celeritas_density_culling.options.keep_named=Не приховувати названих
+celeritas_density_culling.options.keep_named.tooltip=Сутності з біркою ніколи не приховуються.
+celeritas_density_culling.options.excluded_entities=Виключені сутності...
+celeritas_density_culling.options.excluded_entities.tooltip=Типи сутностей, які ніколи не приховуються. Гравці не приховуються ніколи.
+celeritas_density_culling.options.excluded_entities.title=Виключені сутності
+celeritas_density_culling.options.excluded_entities.hint=ID сутностей через кому (minecraft: можна не писати)
+celeritas_density_culling.options.boundary_margin=Запас на межі секції
+celeritas_density_culling.options.boundary_margin.tooltip=Наскільки сутність може вийти за межі своєї секції 16x16x16, перш ніж її буде віднесено до сусідньої. Не дає сутностям на межі секції постійно переходити з групи в групу.
+celeritas_density_culling.options.blocks=%s бл.

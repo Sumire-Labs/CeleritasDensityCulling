@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Dichte-Culling
+celeritas_density_culling.options.open=Dichte-Culling...
+celeritas_density_culling.options.mode=Modus
+celeritas_density_culling.options.mode.off=Aus
+celeritas_density_culling.options.mode.low=Niedrig
+celeritas_density_culling.options.mode.high=Hoch
+celeritas_density_culling.options.mode.custom=Benutzerdefiniert
+celeritas_density_culling.options.mode.off.tooltip=Zeichnet jedes Objekt: kein Culling.
+celeritas_density_culling.options.mode.low.tooltip=Blendet mehr von einer Menge aus, für mehr Leistung: höchstens 6 jeder Art pro 16x16x16-Abschnitt ab 16 Blöcken Entfernung, 2 ab 32, 1 ab 64.
+celeritas_density_culling.options.mode.high.tooltip=Die Standardeinstellung: höchstens 8 jeder Art pro 16x16x16-Abschnitt ab 16 Blöcken Entfernung, 4 ab 32, 2 ab 64.
+celeritas_density_culling.options.mode.custom.tooltip=Die Stufen aus config/celeritas_density_culling.properties, die keiner Voreinstellung entsprechen.
+celeritas_density_culling.options.group.entities=Objekte
+celeritas_density_culling.options.group.sections=Abschnitte
+celeritas_density_culling.options.per_type=Jede Art einzeln zählen
+celeritas_density_culling.options.per_type.tooltip=Jeder Objekttyp hat sein eigenes Limit, sodass eine Kuh in einem Schafgehege nie wegen der Schafe ausgeblendet wird. Aus: Alle Arten teilen sich ein Limit pro Abschnitt.
+celeritas_density_culling.options.only_living=Nur lebende Objekte
+celeritas_density_culling.options.only_living.tooltip=Nur Tiere und Kreaturen werden ausgeblendet. Aus: Auch Rahmen, fallengelassene Gegenstände, Loren und andere Objekte werden ausgeblendet.
+celeritas_density_culling.options.keep_named=Benannte Objekte behalten
+celeritas_density_culling.options.keep_named.tooltip=Objekte mit einem Namensschild werden nie ausgeblendet.
+celeritas_density_culling.options.excluded_entities=Ausgenommene Objekte...
+celeritas_density_culling.options.excluded_entities.tooltip=Objekttypen, die nie ausgeblendet werden. Spieler werden es ohnehin nie.
+celeritas_density_culling.options.excluded_entities.title=Ausgenommene Objekte
+celeritas_density_culling.options.excluded_entities.hint=Objekt-IDs, durch Kommas getrennt (minecraft: kann weggelassen werden)
+celeritas_density_culling.options.boundary_margin=Abschnittsrand-Toleranz
+celeritas_density_culling.options.boundary_margin.tooltip=Wie weit ein Objekt aus seinem 16x16x16-Abschnitt herauswandern darf, bevor es zum benachbarten zählt. Verhindert, dass Objekte auf einer Abschnittsgrenze ständig die Gruppe wechseln.
+celeritas_density_culling.options.blocks=%s Blöcke

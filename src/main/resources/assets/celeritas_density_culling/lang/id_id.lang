@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Culling Kepadatan
+celeritas_density_culling.options.open=Culling Kepadatan...
+celeritas_density_culling.options.mode=Mode
+celeritas_density_culling.options.mode.off=Mati
+celeritas_density_culling.options.mode.low=Rendah
+celeritas_density_culling.options.mode.high=Tinggi
+celeritas_density_culling.options.mode.custom=Kustom
+celeritas_density_culling.options.mode.off.tooltip=Menggambar semua entitas: tanpa culling.
+celeritas_density_culling.options.mode.low.tooltip=Menyembunyikan lebih banyak kerumunan demi kecepatan: paling banyak 6 dari tiap jenis per bagian 16x16x16 pada jarak 16+ blok, 2 pada 32+, 1 pada 64+.
+celeritas_density_culling.options.mode.high.tooltip=Bawaan: paling banyak 8 dari tiap jenis per bagian 16x16x16 pada jarak 16+ blok, 4 pada 32+, 2 pada 64+.
+celeritas_density_culling.options.mode.custom.tooltip=Tingkatan dari config/celeritas_density_culling.properties, yang tidak cocok dengan prasetel mana pun.
+celeritas_density_culling.options.group.entities=Entitas
+celeritas_density_culling.options.group.sections=Bagian
+celeritas_density_culling.options.per_type=Hitung Tiap Jenis Terpisah
+celeritas_density_culling.options.per_type.tooltip=Tiap jenis entitas punya batasnya sendiri, jadi sapi di kandang domba tidak pernah disembunyikan karena dombanya. Mati: semua jenis berbagi satu batas per bagian.
+celeritas_density_culling.options.only_living=Hanya Entitas Hidup
+celeritas_density_culling.options.only_living.tooltip=Hanya hewan dan mob yang disembunyikan. Mati: bingkai benda, benda yang dijatuhkan, kereta tambang, dan entitas lain juga disembunyikan.
+celeritas_density_culling.options.keep_named=Pertahankan Entitas Bernama
+celeritas_density_culling.options.keep_named.tooltip=Entitas dengan label nama tidak pernah disembunyikan.
+celeritas_density_culling.options.excluded_entities=Entitas Dikecualikan...
+celeritas_density_culling.options.excluded_entities.tooltip=Jenis entitas yang tidak pernah disembunyikan. Pemain tidak pernah disembunyikan.
+celeritas_density_culling.options.excluded_entities.title=Entitas Dikecualikan
+celeritas_density_culling.options.excluded_entities.hint=ID entitas, dipisahkan koma (minecraft: boleh dihilangkan)
+celeritas_density_culling.options.boundary_margin=Margin Batas Bagian
+celeritas_density_culling.options.boundary_margin.tooltip=Seberapa jauh entitas boleh keluar dari bagian 16x16x16-nya sebelum dihitung ke bagian tetangga. Mencegah entitas di batas bagian berpindah grup bolak-balik.
+celeritas_density_culling.options.blocks=%s blok

@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Lọc theo mật độ
+celeritas_density_culling.options.open=Lọc theo mật độ...
+celeritas_density_culling.options.mode=Chế độ
+celeritas_density_culling.options.mode.off=Tắt
+celeritas_density_culling.options.mode.low=Thấp
+celeritas_density_culling.options.mode.high=Cao
+celeritas_density_culling.options.mode.custom=Tùy chỉnh
+celeritas_density_culling.options.mode.off.tooltip=Vẽ mọi thực thể: không lọc.
+celeritas_density_culling.options.mode.low.tooltip=Ẩn nhiều hơn trong đám đông để tăng tốc độ: tối đa 6 thực thể mỗi loại trên mỗi phần 16x16x16 ở cách 16+ khối, 2 ở 32+, 1 ở 64+.
+celeritas_density_culling.options.mode.high.tooltip=Mặc định: tối đa 8 thực thể mỗi loại trên mỗi phần 16x16x16 ở cách 16+ khối, 4 ở 32+, 2 ở 64+.
+celeritas_density_culling.options.mode.custom.tooltip=Các mức từ config/celeritas_density_culling.properties, không khớp với cấu hình sẵn nào.
+celeritas_density_culling.options.group.entities=Thực thể
+celeritas_density_culling.options.group.sections=Phần
+celeritas_density_culling.options.per_type=Đếm riêng từng loại
+celeritas_density_culling.options.per_type.tooltip=Mỗi loại thực thể có giới hạn riêng, nên một con bò trong chuồng cừu sẽ không bao giờ bị ẩn vì đàn cừu. Tắt: mọi loại dùng chung một giới hạn cho mỗi phần.
+celeritas_density_culling.options.only_living=Chỉ thực thể sống
+celeritas_density_culling.options.only_living.tooltip=Chỉ ẩn động vật và sinh vật. Tắt: khung vật phẩm, vật phẩm rơi, xe goòng và các thực thể khác cũng bị ẩn.
+celeritas_density_culling.options.keep_named=Giữ thực thể có tên
+celeritas_density_culling.options.keep_named.tooltip=Thực thể có thẻ tên không bao giờ bị ẩn.
+celeritas_density_culling.options.excluded_entities=Thực thể loại trừ...
+celeritas_density_culling.options.excluded_entities.tooltip=Các loại thực thể không bao giờ bị ẩn. Người chơi không bao giờ bị ẩn.
+celeritas_density_culling.options.excluded_entities.title=Thực thể loại trừ
+celeritas_density_culling.options.excluded_entities.hint=ID thực thể, phân tách bằng dấu phẩy (có thể bỏ minecraft:)
+celeritas_density_culling.options.boundary_margin=Biên độ ranh giới phần
+celeritas_density_culling.options.boundary_margin.tooltip=Khoảng cách một thực thể có thể đi ra ngoài phần 16x16x16 của nó trước khi được tính vào phần bên cạnh. Ngăn các thực thể ở ranh giới phần liên tục đổi nhóm qua lại.
+celeritas_density_culling.options.blocks=%s khối

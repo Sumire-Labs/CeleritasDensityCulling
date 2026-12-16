@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Täthetsgallring
+celeritas_density_culling.options.open=Täthetsgallring...
+celeritas_density_culling.options.mode=Läge
+celeritas_density_culling.options.mode.off=Av
+celeritas_density_culling.options.mode.low=Låg
+celeritas_density_culling.options.mode.high=Hög
+celeritas_density_culling.options.mode.custom=Anpassad
+celeritas_density_culling.options.mode.off.tooltip=Ritar alla entiteter: ingen gallring.
+celeritas_density_culling.options.mode.low.tooltip=Döljer mer av en folkmassa för högre hastighet: högst 6 av varje sort per 16x16x16-sektion 16+ block bort, 2 vid 32+, 1 vid 64+.
+celeritas_density_culling.options.mode.high.tooltip=Standard: högst 8 av varje sort per 16x16x16-sektion 16+ block bort, 4 vid 32+, 2 vid 64+.
+celeritas_density_culling.options.mode.custom.tooltip=Nivåerna från config/celeritas_density_culling.properties, som inte matchar någon förinställning.
+celeritas_density_culling.options.group.entities=Entiteter
+celeritas_density_culling.options.group.sections=Sektioner
+celeritas_density_culling.options.per_type=Räkna varje sort för sig
+celeritas_density_culling.options.per_type.tooltip=Varje entitetstyp har sin egen gräns, så en ko i en fårhage döljs aldrig på grund av fåren. Av: alla sorter delar en gräns per sektion.
+celeritas_density_culling.options.only_living=Endast levande entiteter
+celeritas_density_culling.options.only_living.tooltip=Endast djur och varelser döljs. Av: föremålsramar, tappade föremål, gruvvagnar och andra entiteter döljs också.
+celeritas_density_culling.options.keep_named=Behåll namngivna entiteter
+celeritas_density_culling.options.keep_named.tooltip=Entiteter med namnskylt döljs aldrig.
+celeritas_density_culling.options.excluded_entities=Undantagna entiteter...
+celeritas_density_culling.options.excluded_entities.tooltip=Entitetstyper som aldrig döljs. Spelare döljs aldrig.
+celeritas_density_culling.options.excluded_entities.title=Undantagna entiteter
+celeritas_density_culling.options.excluded_entities.hint=Entitets-ID:n, kommaseparerade (minecraft: kan utelämnas)
+celeritas_density_culling.options.boundary_margin=Marginal vid sektionsgräns
+celeritas_density_culling.options.boundary_margin.tooltip=Hur långt en entitet får vandra utanför sin 16x16x16-sektion innan den räknas till grannsektionen. Hindrar entiteter på en sektionsgräns från att byta grupp fram och tillbaka.
+celeritas_density_culling.options.blocks=%s block

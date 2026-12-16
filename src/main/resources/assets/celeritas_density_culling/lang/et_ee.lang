@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Tiheduse kärpimine
+celeritas_density_culling.options.open=Tiheduse kärpimine...
+celeritas_density_culling.options.mode=Režiim
+celeritas_density_culling.options.mode.off=Väljas
+celeritas_density_culling.options.mode.low=Madal
+celeritas_density_culling.options.mode.high=Kõrge
+celeritas_density_culling.options.mode.custom=Kohandatud
+celeritas_density_culling.options.mode.off.tooltip=Joonistab kõik olemid: kärpimist pole.
+celeritas_density_culling.options.mode.low.tooltip=Peidab suurema kiiruse nimel rohkem rahvahulgast: kõige rohkem 6 igat liiki 16x16x16 sektsiooni kohta 16+ ploki kaugusel, 2 32+ ja 1 64+ ploki kaugusel.
+celeritas_density_culling.options.mode.high.tooltip=Vaikimisi: kõige rohkem 8 igat liiki 16x16x16 sektsiooni kohta 16+ ploki kaugusel, 4 32+ ja 2 64+ ploki kaugusel.
+celeritas_density_culling.options.mode.custom.tooltip=Tasemed failist config/celeritas_density_culling.properties, mis ei vasta ühelegi eelseadistusele.
+celeritas_density_culling.options.group.entities=Olemid
+celeritas_density_culling.options.group.sections=Sektsioonid
+celeritas_density_culling.options.per_type=Loe iga liiki eraldi
+celeritas_density_culling.options.per_type.tooltip=Igal olemitüübil on oma piirang, nii et lambaaedikus olevat lehma ei peideta kunagi lammaste tõttu. Väljas: kõik liigid jagavad sektsiooni kohta üht piirangut.
+celeritas_density_culling.options.only_living=Ainult elusolendid
+celeritas_density_culling.options.only_living.tooltip=Peidetakse ainult loomi ja elukaid. Väljas: peidetakse ka esemeraame, maha visatud esemeid, kaevanduskärusid ja muid olemeid.
+celeritas_density_culling.options.keep_named=Säilita nimega olemid
+celeritas_density_culling.options.keep_named.tooltip=Nimesildiga olemeid ei peideta kunagi.
+celeritas_density_culling.options.excluded_entities=Välistatud olemid...
+celeritas_density_culling.options.excluded_entities.tooltip=Olemitüübid, mida ei peideta kunagi. Mängijaid ei peideta kunagi.
+celeritas_density_culling.options.excluded_entities.title=Välistatud olemid
+celeritas_density_culling.options.excluded_entities.hint=Olemite ID-d, komadega eraldatud (minecraft: võib ära jätta)
+celeritas_density_culling.options.boundary_margin=Sektsiooni piiri varu
+celeritas_density_culling.options.boundary_margin.tooltip=Kui kaugele võib olem oma 16x16x16 sektsioonist välja liikuda, enne kui see loetakse naabersektsiooni. Hoiab ära, et sektsiooni piiril olevad olemid vahetaksid pidevalt rühma.
+celeritas_density_culling.options.blocks=%s plokki

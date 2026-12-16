@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Dichtheid-culling
+celeritas_density_culling.options.open=Dichtheid-culling...
+celeritas_density_culling.options.mode=Modus
+celeritas_density_culling.options.mode.off=Uit
+celeritas_density_culling.options.mode.low=Laag
+celeritas_density_culling.options.mode.high=Hoog
+celeritas_density_culling.options.mode.custom=Aangepast
+celeritas_density_culling.options.mode.off.tooltip=Tekent elke entiteit: geen culling.
+celeritas_density_culling.options.mode.low.tooltip=Verbergt meer van een menigte voor meer snelheid: hoogstens 6 van elke soort per sectie van 16x16x16 op 16+ blokken afstand, 2 op 32+, 1 op 64+.
+celeritas_density_culling.options.mode.high.tooltip=De standaard: hoogstens 8 van elke soort per sectie van 16x16x16 op 16+ blokken afstand, 4 op 32+, 2 op 64+.
+celeritas_density_culling.options.mode.custom.tooltip=De niveaus uit config/celeritas_density_culling.properties, die met geen enkele voorinstelling overeenkomen.
+celeritas_density_culling.options.group.entities=Entiteiten
+celeritas_density_culling.options.group.sections=Secties
+celeritas_density_culling.options.per_type=Elke soort apart tellen
+celeritas_density_culling.options.per_type.tooltip=Elk entiteittype heeft een eigen limiet, dus een koe in een schaapskooi wordt nooit verborgen vanwege de schapen. Uit: alle soorten delen één limiet per sectie.
+celeritas_density_culling.options.only_living=Alleen levende entiteiten
+celeritas_density_culling.options.only_living.tooltip=Alleen dieren en wezens worden verborgen. Uit: ook voorwerplijsten, gevallen voorwerpen, mijnkarren en andere entiteiten worden verborgen.
+celeritas_density_culling.options.keep_named=Benoemde entiteiten behouden
+celeritas_density_culling.options.keep_named.tooltip=Entiteiten met een naamkaartje worden nooit verborgen.
+celeritas_density_culling.options.excluded_entities=Uitgesloten entiteiten...
+celeritas_density_culling.options.excluded_entities.tooltip=Entiteittypen die nooit worden verborgen. Spelers worden dat nooit.
+celeritas_density_culling.options.excluded_entities.title=Uitgesloten entiteiten
+celeritas_density_culling.options.excluded_entities.hint=Entiteit-ID's, gescheiden door komma's (minecraft: mag worden weggelaten)
+celeritas_density_culling.options.boundary_margin=Marge sectiegrens
+celeritas_density_culling.options.boundary_margin.tooltip=Hoe ver een entiteit buiten zijn sectie van 16x16x16 mag komen voordat hij bij de naburige telt. Voorkomt dat entiteiten op een sectiegrens steeds van groep wisselen.
+celeritas_density_culling.options.blocks=%s blokken

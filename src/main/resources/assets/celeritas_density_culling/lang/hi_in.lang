@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=घनत्व कलिंग
+celeritas_density_culling.options.open=घनत्व कलिंग...
+celeritas_density_culling.options.mode=मोड
+celeritas_density_culling.options.mode.off=बंद
+celeritas_density_culling.options.mode.low=कम
+celeritas_density_culling.options.mode.high=उच्च
+celeritas_density_culling.options.mode.custom=कस्टम
+celeritas_density_culling.options.mode.off.tooltip=हर एंटिटी को दिखाता है: कोई कलिंग नहीं।
+celeritas_density_culling.options.mode.low.tooltip=ज़्यादा गति के लिए भीड़ का ज़्यादा हिस्सा छिपाता है: 16+ ब्लॉक दूर हर 16x16x16 सेक्शन में हर प्रकार की अधिकतम 6, 32+ पर 2, 64+ पर 1।
+celeritas_density_culling.options.mode.high.tooltip=डिफ़ॉल्ट: 16+ ब्लॉक दूर हर 16x16x16 सेक्शन में हर प्रकार की अधिकतम 8, 32+ पर 4, 64+ पर 2।
+celeritas_density_culling.options.mode.custom.tooltip=config/celeritas_density_culling.properties के टियर, जो किसी भी प्रीसेट से मेल नहीं खाते।
+celeritas_density_culling.options.group.entities=एंटिटी
+celeritas_density_culling.options.group.sections=सेक्शन
+celeritas_density_culling.options.per_type=हर प्रकार को अलग से गिनें
+celeritas_density_culling.options.per_type.tooltip=हर एंटिटी प्रकार की अपनी सीमा होती है, इसलिए भेड़ों के बाड़े में मौजूद गाय भेड़ों की वजह से कभी नहीं छिपती। बंद: सभी प्रकार हर सेक्शन में एक ही सीमा साझा करते हैं।
+celeritas_density_culling.options.only_living=केवल जीवित एंटिटी
+celeritas_density_culling.options.only_living.tooltip=केवल जानवर और मॉब छिपाए जाते हैं। बंद: आइटम फ़्रेम, गिराए गए आइटम, माइनकार्ट और अन्य एंटिटी भी छिपाई जाती हैं।
+celeritas_density_culling.options.keep_named=नाम वाली एंटिटी रखें
+celeritas_density_culling.options.keep_named.tooltip=नाम टैग वाली एंटिटी कभी नहीं छिपाई जातीं।
+celeritas_density_culling.options.excluded_entities=बाहर रखी गई एंटिटी...
+celeritas_density_culling.options.excluded_entities.tooltip=एंटिटी प्रकार जो कभी नहीं छिपाए जाते। खिलाड़ी कभी नहीं छिपाए जाते।
+celeritas_density_culling.options.excluded_entities.title=बाहर रखी गई एंटिटी
+celeritas_density_culling.options.excluded_entities.hint=एंटिटी ID, कॉमा से अलग (minecraft: छोड़ा जा सकता है)
+celeritas_density_culling.options.boundary_margin=सेक्शन सीमा मार्जिन
+celeritas_density_culling.options.boundary_margin.tooltip=कोई एंटिटी अपने 16x16x16 सेक्शन से कितनी दूर तक जा सकती है, इससे पहले कि वह पड़ोसी सेक्शन में गिनी जाए। सेक्शन की सीमा पर मौजूद एंटिटी को बार-बार समूह बदलने से रोकता है।
+celeritas_density_culling.options.blocks=%s ब्लॉक

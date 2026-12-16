@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=密度剔除
+celeritas_density_culling.options.open=密度剔除...
+celeritas_density_culling.options.mode=模式
+celeritas_density_culling.options.mode.off=关
+celeritas_density_culling.options.mode.low=低
+celeritas_density_culling.options.mode.high=高
+celeritas_density_culling.options.mode.custom=自定义
+celeritas_density_culling.options.mode.off.tooltip=渲染所有实体：不进行剔除。
+celeritas_density_culling.options.mode.low.tooltip=隐藏更多聚集的实体以换取更高速度：在 16 格及更远处的每个 16x16x16 区段中，每种实体最多显示 6 个，32 格及更远处 2 个，64 格及更远处 1 个。
+celeritas_density_culling.options.mode.high.tooltip=默认设置：在 16 格及更远处的每个 16x16x16 区段中，每种实体最多显示 8 个，32 格及更远处 4 个，64 格及更远处 2 个。
+celeritas_density_culling.options.mode.custom.tooltip=来自 config/celeritas_density_culling.properties 的分级，与任何预设都不匹配。
+celeritas_density_culling.options.group.entities=实体
+celeritas_density_culling.options.group.sections=区段
+celeritas_density_culling.options.per_type=按种类分别计数
+celeritas_density_culling.options.per_type.tooltip=每种实体都有自己的上限，因此羊圈里的牛绝不会因为羊而被隐藏。关：所有种类共用每个区段的同一上限。
+celeritas_density_culling.options.only_living=仅限生物
+celeritas_density_culling.options.only_living.tooltip=只隐藏动物和怪物。关：物品展示框、掉落物、矿车等其他实体也会被隐藏。
+celeritas_density_culling.options.keep_named=保留已命名实体
+celeritas_density_culling.options.keep_named.tooltip=用命名牌命名过的实体永远不会被隐藏。
+celeritas_density_culling.options.excluded_entities=排除的实体...
+celeritas_density_culling.options.excluded_entities.tooltip=永远不会被隐藏的实体类型。玩家永远不会被隐藏。
+celeritas_density_culling.options.excluded_entities.title=排除的实体
+celeritas_density_culling.options.excluded_entities.hint=实体 ID，以逗号分隔（可省略 minecraft:）
+celeritas_density_culling.options.boundary_margin=区段边界余量
+celeritas_density_culling.options.boundary_margin.tooltip=实体可以离开其 16x16x16 区段多远，才会被计入相邻区段。防止位于区段边界上的实体在分组之间来回切换。
+celeritas_density_culling.options.blocks=%s 格

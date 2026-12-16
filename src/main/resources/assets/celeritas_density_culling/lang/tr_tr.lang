@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Yoğunluk Ayıklama
+celeritas_density_culling.options.open=Yoğunluk Ayıklama...
+celeritas_density_culling.options.mode=Mod
+celeritas_density_culling.options.mode.off=Kapalı
+celeritas_density_culling.options.mode.low=Düşük
+celeritas_density_culling.options.mode.high=Yüksek
+celeritas_density_culling.options.mode.custom=Özel
+celeritas_density_culling.options.mode.off.tooltip=Tüm varlıkları çizer: ayıklama yok.
+celeritas_density_culling.options.mode.low.tooltip=Daha fazla hız için kalabalığın daha fazlasını gizler: 16+ blok uzaktaki her 16x16x16 bölümde her türden en fazla 6, 32+ uzaklıkta 2, 64+ uzaklıkta 1.
+celeritas_density_culling.options.mode.high.tooltip=Varsayılan: 16+ blok uzaktaki her 16x16x16 bölümde her türden en fazla 8, 32+ uzaklıkta 4, 64+ uzaklıkta 2.
+celeritas_density_culling.options.mode.custom.tooltip=config/celeritas_density_culling.properties dosyasındaki, hiçbir ön ayarla eşleşmeyen kademeler.
+celeritas_density_culling.options.group.entities=Varlıklar
+celeritas_density_culling.options.group.sections=Bölümler
+celeritas_density_culling.options.per_type=Her Türü Ayrı Say
+celeritas_density_culling.options.per_type.tooltip=Her varlık türünün kendi sınırı vardır; böylece koyun ağılındaki bir inek koyunlar yüzünden asla gizlenmez. Kapalı: tüm türler bölüm başına tek bir sınırı paylaşır.
+celeritas_density_culling.options.only_living=Yalnızca Canlı Varlıklar
+celeritas_density_culling.options.only_living.tooltip=Yalnızca hayvanlar ve yaratıklar gizlenir. Kapalı: eşya çerçeveleri, yere atılan eşyalar, maden arabaları ve diğer varlıklar da gizlenir.
+celeritas_density_culling.options.keep_named=İsimli Varlıkları Koru
+celeritas_density_culling.options.keep_named.tooltip=İsim etiketi olan varlıklar asla gizlenmez.
+celeritas_density_culling.options.excluded_entities=Hariç Tutulan Varlıklar...
+celeritas_density_culling.options.excluded_entities.tooltip=Asla gizlenmeyen varlık türleri. Oyuncular asla gizlenmez.
+celeritas_density_culling.options.excluded_entities.title=Hariç Tutulan Varlıklar
+celeritas_density_culling.options.excluded_entities.hint=Varlık kimlikleri, virgülle ayrılmış (minecraft: yazılmayabilir)
+celeritas_density_culling.options.boundary_margin=Bölüm Sınırı Payı
+celeritas_density_culling.options.boundary_margin.tooltip=Bir varlığın komşu bölüme sayılmadan önce kendi 16x16x16 bölümünün ne kadar dışına çıkabileceği. Bölüm sınırındaki varlıkların gruplar arasında sürekli gidip gelmesini önler.
+celeritas_density_culling.options.blocks=%s blok

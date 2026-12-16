@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=Отсечение по плотности
+celeritas_density_culling.options.open=Отсечение по плотности...
+celeritas_density_culling.options.mode=Режим
+celeritas_density_culling.options.mode.off=Выкл.
+celeritas_density_culling.options.mode.low=Низкий
+celeritas_density_culling.options.mode.high=Высокий
+celeritas_density_culling.options.mode.custom=Свой
+celeritas_density_culling.options.mode.off.tooltip=Отрисовывает все сущности: без отсечения.
+celeritas_density_culling.options.mode.low.tooltip=Скрывает большую часть скопления ради скорости: не больше 6 сущностей каждого вида на секцию 16x16x16 на расстоянии от 16 блоков, 2 — от 32, 1 — от 64.
+celeritas_density_culling.options.mode.high.tooltip=По умолчанию: не больше 8 сущностей каждого вида на секцию 16x16x16 на расстоянии от 16 блоков, 4 — от 32, 2 — от 64.
+celeritas_density_culling.options.mode.custom.tooltip=Уровни из config/celeritas_density_culling.properties, не совпадающие ни с одной предустановкой.
+celeritas_density_culling.options.group.entities=Сущности
+celeritas_density_culling.options.group.sections=Секции
+celeritas_density_culling.options.per_type=Считать каждый вид отдельно
+celeritas_density_culling.options.per_type.tooltip=У каждого типа сущностей свой лимит, поэтому корова в загоне с овцами никогда не скрывается из-за овец. Выкл.: все виды делят один лимит на секцию.
+celeritas_density_culling.options.only_living=Только живые сущности
+celeritas_density_culling.options.only_living.tooltip=Скрываются только животные и мобы. Выкл.: рамки, выброшенные предметы, вагонетки и другие сущности тоже скрываются.
+celeritas_density_culling.options.keep_named=Не скрывать именованных
+celeritas_density_culling.options.keep_named.tooltip=Сущности с биркой никогда не скрываются.
+celeritas_density_culling.options.excluded_entities=Исключённые сущности...
+celeritas_density_culling.options.excluded_entities.tooltip=Типы сущностей, которые никогда не скрываются. Игроки не скрываются никогда.
+celeritas_density_culling.options.excluded_entities.title=Исключённые сущности
+celeritas_density_culling.options.excluded_entities.hint=ID сущностей через запятую (minecraft: можно не писать)
+celeritas_density_culling.options.boundary_margin=Запас на границе секции
+celeritas_density_culling.options.boundary_margin.tooltip=Насколько сущность может выйти за пределы своей секции 16x16x16, прежде чем будет отнесена к соседней. Не даёт сущностям на границе секции постоянно переходить из группы в группу.
+celeritas_density_culling.options.blocks=%s бл.

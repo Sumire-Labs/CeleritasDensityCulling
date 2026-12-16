@@ -1,0 +1,29 @@
+# This translation was machine translated and may contain mistakes.
+# Corrections are welcome: please open a pull request at https://github.com/Sumire-Labs/CeleritasDensityCulling
+celeritas_density_culling.name=Celeritas Density Culling
+celeritas_density_culling.options.page=密度カリング
+celeritas_density_culling.options.open=密度カリング...
+celeritas_density_culling.options.mode=モード
+celeritas_density_culling.options.mode.off=オフ
+celeritas_density_culling.options.mode.low=低
+celeritas_density_culling.options.mode.high=高
+celeritas_density_culling.options.mode.custom=カスタム
+celeritas_density_culling.options.mode.off.tooltip=すべてのエンティティを描画します。カリングは行いません。
+celeritas_density_culling.options.mode.low.tooltip=速度を優先して群れをより多く隠します。16x16x16 のセクションごとに各種類を、16ブロック以上先では最大6体、32ブロック以上先では2体、64ブロック以上先では1体まで描画します。
+celeritas_density_culling.options.mode.high.tooltip=既定の設定です。16x16x16 のセクションごとに各種類を、16ブロック以上先では最大8体、32ブロック以上先では4体、64ブロック以上先では2体まで描画します。
+celeritas_density_culling.options.mode.custom.tooltip=config/celeritas_density_culling.properties に書かれた段階で、どのプリセットとも一致しません。
+celeritas_density_culling.options.group.entities=エンティティ
+celeritas_density_culling.options.group.sections=セクション
+celeritas_density_culling.options.per_type=種類ごとに数える
+celeritas_density_culling.options.per_type.tooltip=エンティティの種類ごとに上限があるため、羊の囲いにいる牛が羊のせいで隠れることはありません。オフ: すべての種類がセクションごとに1つの上限を共有します。
+celeritas_density_culling.options.only_living=生物のみ
+celeritas_density_culling.options.only_living.tooltip=動物とモブだけを隠します。オフ: 額縁、ドロップしたアイテム、トロッコなどのエンティティも隠します。
+celeritas_density_culling.options.keep_named=名前付きを残す
+celeritas_density_culling.options.keep_named.tooltip=名札で名前を付けたエンティティは隠しません。
+celeritas_density_culling.options.excluded_entities=除外するエンティティ...
+celeritas_density_culling.options.excluded_entities.tooltip=隠さないエンティティの種類です。プレイヤーは常に隠しません。
+celeritas_density_culling.options.excluded_entities.title=除外するエンティティ
+celeritas_density_culling.options.excluded_entities.hint=エンティティIDをカンマ区切りで入力（minecraft: は省略可）
+celeritas_density_culling.options.boundary_margin=セクション境界の余裕
+celeritas_density_culling.options.boundary_margin.tooltip=エンティティが元の 16x16x16 セクションからどれだけはみ出すと、隣のセクションに数えられるかです。セクションの境界にいるエンティティが、グループを行ったり来たりしないようにします。
+celeritas_density_culling.options.blocks=%sブロック
