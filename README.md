@@ -18,19 +18,21 @@ also set your own tiers in the config file. Hidden entities still tick and can s
 
 *Captured on Forge 1.12.2 with only Density Culling installed (no Celeritas / Nothirium).*
 
-## Requirements
+## Dependencies
 
-- Minecraft 1.12.2 with Forge, and [MixinBooter](https://github.com/CleanroomMC/MixinBooter) (built and tested with 11.18).
-- Client side only.
-- [Celeritas](https://git.taumc.org/embeddedt/celeritas) is optional. With it, the settings are on the Density Culling
-  page of the Celeritas video settings. Without it (vanilla rendering, [Nothirium](https://modrinth.com/mod/nothirium),
-  ...), the culling works the same, and the vanilla video settings get a "Density Culling..." button for the same
-  settings. The Config button in the mod list opens them too, and so does editing
-  `config/celeritas_density_culling.properties`.
-- Works together with Entity Culling, both [tr7zw's](https://modrinth.com/mod/entityculling) and
-  [Meldexun's](https://modrinth.com/mod/entity-culling) (with RenderLib, which replaces the entity render loop: this mod
-  culls in RenderLib's loop too). Entity Culling hides what is behind walls, this mod thins out crowds in sight; together
-  they skip both.
+### Required
+
+- [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.12.2.html) for Minecraft 1.12.2
+- [MixinBooter](https://github.com/CleanroomMC/MixinBooter)
+
+### Optional
+
+- [Celeritas](https://git.taumc.org/embeddedt/celeritas)
+- [Nothirium](https://modrinth.com/mod/nothirium)
+- Entity Culling: [tr7zw's](https://modrinth.com/mod/entityculling) or [Meldexun's](https://modrinth.com/mod/entity-culling)
+
+Client side only. With Celeritas, the settings are on the Density Culling page of its video settings; without it, use
+the "Density Culling..." button in the vanilla video settings or the Config button in the mod list.
 
 ## Playtests
 
