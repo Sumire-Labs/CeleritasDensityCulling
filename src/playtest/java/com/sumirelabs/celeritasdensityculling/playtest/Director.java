@@ -47,6 +47,8 @@ import org.lwjgl.opengl.Display;
  * <li>{@code all}: pens and screen, then page when Celeritas is installed.
  * <li>{@code perf}: frame times on a 2,560 animal farm (64 pens of 40, no AI) from two views, in OFF, HIGH and LOW,
  *     twice. {@code baseline}: the same with the mod's mixins not applied (as if it were not installed).
+ * <li>{@code showcase}: the farm from both views in OFF, HIGH and LOW, each measured and then screenshotted without
+ *     the HUD, for comparison images.
  * <li>{@code profile}: the farm in HIGH for 30 s between {@link #profileStart()} and {@link #profileStop()}, for a
  *     profiler's method triggers (e.g. JProfiler: start and stop CPU recording on these two methods).
  * </ul>
@@ -195,6 +197,20 @@ public final class Director implements Script {
                             mode(m);
                             measure("round " + round + " " + (inside ? "inside" : "edge") + " " + m, 60, 300);
                         }
+                    }
+                }
+                break;
+            case "showcase":
+                farm();
+                for (boolean inside : new boolean[] {true, false}) {
+                    farmView(inside);
+                    for (CullConfig.Mode m : new CullConfig.Mode[] {CullConfig.Mode.OFF, CullConfig.Mode.HIGH, CullConfig.Mode.LOW}) {
+                        String name = "showcase_" + (inside ? "inside" : "edge") + "_" + m.name().toLowerCase(Locale.ROOT);
+                        mode(m);
+                        step(() -> mc.gameSettings.hideGUI = true); // as F1: the farm only
+                        measure(name, 60, 300);
+                        step(() -> screenshot(name));
+                        step(() -> mc.gameSettings.hideGUI = false);
                     }
                 }
                 break;
