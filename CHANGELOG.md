@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1-beta] - 2026-12-19
+
+### Changed
+
+- New mod icon
+- README: new description, an OFF vs HIGH comparison image and a dependencies list
+
 ## [0.1.0-beta] - 2026-12-16
 
 ### Features
