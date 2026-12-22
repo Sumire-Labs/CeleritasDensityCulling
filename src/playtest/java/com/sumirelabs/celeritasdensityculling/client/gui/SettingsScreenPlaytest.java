@@ -207,6 +207,15 @@ public final class SettingsScreenPlaytest {
         }
     }
 
+    /** Presses Escape on the open excluded entities screen (it saves, like Done, and goes back to its parent). */
+    public static void escapeExcludedEntities(Script s) {
+        try {
+            ((ExcludedEntitiesScreen) s.mc().currentScreen).keyTyped((char) 0, Keyboard.KEY_ESCAPE);
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
     private static String label(Script s, int id) {
         return button(s, id).displayString;
     }

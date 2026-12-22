@@ -44,6 +44,8 @@ import org.lwjgl.opengl.Display;
  *     so the obfuscated run), with screenshots of the page and the excluded entities screen.
  * <li>{@code screen}: the same checks as page on the settings screen without Celeritas, by clicking its buttons, and
  *     the ways to open it (the mod list's Config button; the vanilla video settings when Celeritas isn't installed).
+ * <li>{@code extra}: the page in Celeritas Extra's new (RSO-style) video settings screen, clicked through like a
+ *     player would (needs Celeritas and Celeritas Extra in the obfuscated run: {@code -Pobf_extra_mods=<jar>}).
  * <li>{@code all}: pens and screen, then page when Celeritas is installed.
  * <li>{@code perf}: frame times on a 2,560 animal farm (64 pens of 40, no AI) from two views, in OFF, HIGH and LOW,
  *     twice. {@code baseline}: the same with the mod's mixins not applied (as if it were not installed).
@@ -182,6 +184,13 @@ public final class Director implements Script {
                 break;
             case "screen":
                 screen();
+                break;
+            case "extra":
+                if (celeritas && Loader.isModLoaded(com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasExtraGuiPlaytest.CELERITAS_EXTRA)) {
+                    com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasExtraGuiPlaytest.queue(this);
+                } else {
+                    check("extra", false, "needs Celeritas and Celeritas Extra: runObfClient -Pobf_extra_mods=<Celeritas Extra jar>");
+                }
                 break;
             case "page":
                 if (celeritas) page();
