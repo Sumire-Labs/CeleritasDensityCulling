@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.2.0-beta] - 2026-12-22
+## [0.2.0-release] - 2026-12-22
 
 ### Features
 
