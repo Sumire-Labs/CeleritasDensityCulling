@@ -32,11 +32,13 @@ public final class CeleritasDensityCulling {
     public void preInit(FMLPreInitializationEvent event) {
         LOG.info("{} loaded", NAME);
         DensityCuller.init(event.getModConfigurationDirectory().toPath());
-        if (Loader.isModLoaded(CELERITAS)) {
-            // a separate class, so that Celeritas's classes are only resolved when it is installed
-            com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasCompat.init();
-        } else {
-            // Celeritas replaces the vanilla video settings, and puts the settings page in its own
+        // a separate class, so that Celeritas's classes are only resolved when it is installed. On Pintonium (a fork
+        // with an older settings API) it adds the page through that API; Actinium has no celeritas id at all
+        boolean celeritasPage = Loader.isModLoaded(CELERITAS)
+            && com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasCompat.init();
+        if (!celeritasPage) {
+            // Celeritas replaces the vanilla video settings, and puts the settings page in its own. Without that page,
+            // a button on the vanilla screen (if it's still the one shown; the mod list's Config button always is)
             MinecraftForge.EVENT_BUS.register(new VideoSettingsButton());
         }
         LOG.info("{} client ready", NAME);

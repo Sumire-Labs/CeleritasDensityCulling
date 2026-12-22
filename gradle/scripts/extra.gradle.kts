@@ -13,5 +13,8 @@ buildscript {
 //     relocate("org.example.library", "${providers.gradleProperty("root_package").get()}.internal.library")
 // }
 
+// The settings page for Pintonium (src/pintonium), compiled against Pintonium's own settings API.
+apply(from = "gradle/scripts/pintonium.gradle.kts")
+
 // In-game playtests (src/playtest): only part of the jar with -Pplaytest=<script>.
 apply(from = "gradle/scripts/playtest.gradle.kts")

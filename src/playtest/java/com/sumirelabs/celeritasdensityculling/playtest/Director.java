@@ -46,6 +46,9 @@ import org.lwjgl.opengl.Display;
  *     the ways to open it (the mod list's Config button; the vanilla video settings when Celeritas isn't installed).
  * <li>{@code extra}: the page in Celeritas Extra's new (RSO-style) video settings screen, clicked through like a
  *     player would (needs Celeritas and Celeritas Extra in the obfuscated run: {@code -Pobf_extra_mods=<jar>}).
+ * <li>{@code fork}: on whatever has the celeritas id, possibly a fork with another settings API (Pintonium, on
+ *     Cleanroom): the page is offered through the matching API and the video settings open and close; on Pintonium
+ *     its page is also shown, edited and applied there. Then pens.
  * <li>{@code all}: pens and screen, then page when Celeritas is installed.
  * <li>{@code perf}: frame times on a 2,560 animal farm (64 pens of 40, no AI) from two views, in OFF, HIGH and LOW,
  *     twice. {@code baseline}: the same with the mod's mixins not applied (as if it were not installed).
@@ -184,6 +187,11 @@ public final class Director implements Script {
                 break;
             case "screen":
                 screen();
+                break;
+            case "fork":
+                if (celeritas) com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasForkPlaytest.queue(this);
+                else check("fork", false, "needs a mod with the celeritas id (Celeritas or a fork such as Pintonium)");
+                pens();
                 break;
             case "extra":
                 if (celeritas && Loader.isModLoaded(com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasExtraGuiPlaytest.CELERITAS_EXTRA)) {
