@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.0-release] - 2026-12-22
+
+### Features
+
+- Add the settings page to Pintonium's video settings ([`5289ace`](https://github.com/Sumire-Labs/CeleritasDensityCulling/commit/5289ace1d470f877804cca6d676cdcedb6e1be07))
+
+**Full Changelog**: https://github.com/Sumire-Labs/CeleritasDensityCulling/compare/0.1.1-beta...0.2.0-release
+
+
 ## [0.1.1-beta] - 2026-12-19
 
 ### Changed
