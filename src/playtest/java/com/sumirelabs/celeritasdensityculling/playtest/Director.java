@@ -49,6 +49,8 @@ import org.lwjgl.opengl.Display;
  * <li>{@code fork}: on whatever has the celeritas id, possibly a fork with another settings API (Pintonium, on
  *     Cleanroom): the page is offered through the matching API and the video settings open and close; on Pintonium
  *     its page is also shown, edited and applied there. Then pens.
+ * <li>{@code actinium}: on Actinium (Cleanroom): the page is offered to Actinium's video settings, shown, edited and
+ *     applied there. Then pens.
  * <li>{@code all}: pens and screen, then page when Celeritas is installed.
  * <li>{@code perf}: frame times on a 2,560 animal farm (64 pens of 40, no AI) from two views, in OFF, HIGH and LOW,
  *     twice. {@code baseline}: the same with the mod's mixins not applied (as if it were not installed).
@@ -191,6 +193,11 @@ public final class Director implements Script {
             case "fork":
                 if (celeritas) com.sumirelabs.celeritasdensityculling.compat.celeritas.CeleritasForkPlaytest.queue(this);
                 else check("fork", false, "needs a mod with the celeritas id (Celeritas or a fork such as Pintonium)");
+                pens();
+                break;
+            case "actinium":
+                if (Loader.isModLoaded(CeleritasDensityCulling.ACTINIUM)) com.sumirelabs.celeritasdensityculling.compat.actinium.ActiniumPlaytest.queue(this);
+                else check("actinium", false, "needs Actinium (Cleanroom only)");
                 pens();
                 break;
             case "extra":

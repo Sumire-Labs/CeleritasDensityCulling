@@ -11,7 +11,7 @@ buildscript {
 
 // Playtests: scripted checks inside the real game (src/playtest; the scripts are listed in its Director).
 // Like the original mod's src/playtest, they are compiled on every build but only go into the jar for a playtest run:
-//   ./gradlew runObfClient -Pplaytest=all     (or pens, screen, page, extra, fork, perf, baseline, showcase, profile)
+//   ./gradlew runObfClient -Pplaytest=all     (or pens, screen, page, extra, fork, actinium, perf, baseline, showcase, profile)
 // The run fails when a check fails. Without -Pplaytest the jar, and so every release, has no playtest classes.
 
 val sourceSets = extensions.getByType<SourceSetContainer>()
@@ -33,7 +33,7 @@ if (providers.gradleProperty("enable_modern_java_syntax").get().toBoolean()) {
 tasks.named("assemble") { dependsOn(playtest.classesTaskName) }
 
 val script = providers.gradleProperty("playtest").orElse("").get().trim().let { if (it == "true") "all" else it }
-val scripts = listOf("all", "pens", "screen", "page", "extra", "fork", "perf", "baseline", "showcase", "profile")
+val scripts = listOf("all", "pens", "screen", "page", "extra", "fork", "actinium", "perf", "baseline", "showcase", "profile")
 if (script.isNotEmpty()) {
     require(script in scripts) { "Unknown playtest script '$script'. Scripts: ${scripts.joinToString()}" }
     val publishing = gradle.startParameter.taskNames.any { it.contains("publish", ignoreCase = true) }
