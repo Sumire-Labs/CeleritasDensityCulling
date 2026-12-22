@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.0-release] - 2026-12-22
+
+### Features
+
+- Add the settings page to Actinium's video settings ([`0fbd941`](https://github.com/Sumire-Labs/CeleritasDensityCulling/commit/0fbd941fc4f614f28c697e77c4bb8b086e10abdf))
+
+**Full Changelog**: https://github.com/Sumire-Labs/CeleritasDensityCulling/compare/0.2.0-release...0.3.0-release
+
+
 ## [0.2.0-release] - 2026-12-22
 
 ### Features
