@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.0-beta] - 2026-12-22
+
+### Features
+
+- Settings page in Pintonium's video settings: Pintonium, a Celeritas fork for Cleanroom, has an older settings API, so the page has a version built with it
+
+### Fixed
+
+- Opening the video settings no longer crashes with a Celeritas fork whose settings API is neither Celeritas's nor Pintonium's: the page is left out, and the settings stay in the mod list (Config) and the config file
+
 ## [0.1.1-beta] - 2026-12-19
 
 ### Changed
