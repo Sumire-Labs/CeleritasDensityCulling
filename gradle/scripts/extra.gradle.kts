@@ -15,6 +15,8 @@ buildscript {
 
 // The settings page for Pintonium (src/pintonium), compiled against Pintonium's own settings API.
 apply(from = "gradle/scripts/pintonium.gradle.kts")
+// The settings page for Actinium (src/actinium), compiled against Actinium's copy of the settings API.
+apply(from = "gradle/scripts/actinium.gradle.kts")
 
 // In-game playtests (src/playtest): only part of the jar with -Pplaytest=<script>.
 apply(from = "gradle/scripts/playtest.gradle.kts")
